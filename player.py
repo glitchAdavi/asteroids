@@ -12,6 +12,8 @@ class Player(CircleShape):
         super().__init__(x, y, PLAYER_RADIUS)
         self.rotation = 0
         self.shoot_timer = 0
+        self.score = 0
+        self.lives = 3
 
     def update(self, dt):
         self.shoot_timer -= dt

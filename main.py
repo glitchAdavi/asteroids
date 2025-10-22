@@ -48,7 +48,7 @@ def main():
             
             for s in shots:
                 if a.isColliding(s):
-                    a.kill()
+                    a.split()
                     s.kill()
         
         for d in drawable:
