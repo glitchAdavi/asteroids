@@ -45,6 +45,11 @@ def main():
             if a.isColliding(player):
                 print("Game Over!")
                 sys.exit()
+            
+            for s in shots:
+                if a.isColliding(s):
+                    a.kill()
+                    s.kill()
         
         for d in drawable:
             d.draw(screen)
